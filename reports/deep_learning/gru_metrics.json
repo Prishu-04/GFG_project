@@ -39,7 +39,7 @@
   "n_parameters": 46273,
   "best_epoch": 25,
   "epochs_run": 33,
-  "train_seconds": 243.0,
+  "train_seconds": 263.6,
   "device": "cpu",
   "seq_len": 16,
   "hyperparameters": {

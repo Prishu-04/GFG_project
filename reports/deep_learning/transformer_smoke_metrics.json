@@ -1,0 +1,54 @@
+{
+  "model": "transformer_smoke",
+  "metrics": {
+    "MAE_vehicles": 49.23739753110567,
+    "RMSE_vehicles": 69.50697736390671,
+    "R2": 0.7422200020574345,
+    "MAE_utilisation": 0.11723190022530616,
+    "class_accuracy": 0.767578125,
+    "class_macro_F1": 0.6595235058430163,
+    "class_within_one_level": 0.958984375,
+    "confusion_matrix": [
+      [
+        239,
+        24,
+        0,
+        0
+      ],
+      [
+        13,
+        95,
+        12,
+        1
+      ],
+      [
+        9,
+        11,
+        29,
+        7
+      ],
+      [
+        2,
+        9,
+        31,
+        30
+      ]
+    ],
+    "n_test_windows": 512
+  },
+  "n_parameters": 77953,
+  "best_epoch": 2,
+  "epochs_run": 2,
+  "train_seconds": 1.6,
+  "device": "cpu",
+  "seq_len": 16,
+  "hyperparameters": {
+    "hidden": 64,
+    "d_model": 64,
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "batch_size": 256
+  }
+}
